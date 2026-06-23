@@ -1,3 +1,4 @@
+/// <reference types="vite/client" />
 import React, { useState, useEffect, useRef } from "react";
 import { 
   Sparkles, 
@@ -18,11 +19,11 @@ import {
 } from "lucide-react";
 
 // ============================================================================
-// KONFIGURASI TELEGRAM (Ubah Token & Chat ID kamu di bawah ini!)
+// KONFIGURASI TELEGRAM (Aman & Diambil otomatis dari Environment Variables)
 // ============================================================================
-// Kamu bisa langsung mengganti nilai string di bawah ini dengan API Key Telegram baru kamu:
-const TELEGRAM_BOT_TOKEN_DEFAULT = "8978327683:AAFKNrU0kZKN4vdMWiMQRnSXpZVZcnbvCjw"; 
-const TELEGRAM_CHAT_ID_DEFAULT = "7262882987";
+// Token & Chat ID diambil secara aman dari Environment Variables (Vercel)
+const TELEGRAM_BOT_TOKEN_DEFAULT = (import.meta.env.VITE_TELEGRAM_BOT_TOKEN || "").trim(); 
+const TELEGRAM_CHAT_ID_DEFAULT = (import.meta.env.VITE_TELEGRAM_CHAT_ID || "").trim();
 // ============================================================================
 
 // Pilihan Lagu Latar Belakang (Acoustic Guitar/Lofi Calming Track)
