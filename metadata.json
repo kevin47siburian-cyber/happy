@@ -1,0 +1,6 @@
+{
+  "name": "Birthday for Alin",
+  "description": "A beautiful, personalized birthday surprise website for Alin with botanical sage green aesthetics and interactive inquiry responses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

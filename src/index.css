@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-sage-light: #B2C9A7;
+  --color-sage: #87A878;
+  --color-sage-dark: #6B8F71;
+  --color-cream-light: #F5F0E8;
+  --color-cream: #EDE8DC;
+  --color-terracotta: #C4845A;
+  --color-charcoal: #2D3530;
+}
+
+/* Base customized layout */
+body {
+  font-family: var(--font-sans);
+  background-color: #070B09;
+  background-image: radial-gradient(circle at 20% 30%, #0c1410 0%, #060907 100%);
+  color: #EDE8DC;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar matching sage green aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-cream-light);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-sage-light);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-sage);
+}
+
+/* Elegant leaf floating transition keys */
+@keyframes float-gentle {
+  0% {
+    transform: translateY(110vh) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.6;
+  }
+  90% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(-10vh) translateX(50px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.animate-float-leaf {
+  animation: float-gentle 15s linear infinite;
+}
+
+/* Twinkle Star Animation */
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+.animate-twinkle {
+  animation: twinkle 3s ease-in-out infinite;
+}
+
+/* Fast Falling Meteor Animation */
+@keyframes meteor-fall {
+  0% {
+    transform: translate(100px, -100px) rotate(45deg) scale(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+    transform: translate(80px, -80px) rotate(45deg) scale(1);
+  }
+  60% {
+    transform: translate(-300px, 300px) rotate(45deg) scale(1);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(-300px, 300px) rotate(45deg) scale(0);
+    opacity: 0;
+  }
+}
+
+.animate-meteor {
+  animation: meteor-fall 7s linear infinite;
+}
+
+/* Astronaut Floating in Zero-Gravity Animation */
+@keyframes astronaut-float {
+  0%, 100% {
+    transform: translateY(0) rotate(5deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(-5deg);
+  }
+}
+
+.animate-astronaut {
+  animation: astronaut-float 6s ease-in-out infinite;
+}
+
+/* Rocket Thruster Rumble & Gentle Hover Animation */
+@keyframes rocket-hover {
+  0%, 100% {
+    transform: translateY(0) translateX(0) rotate(3deg);
+  }
+  25% {
+    transform: translateY(-4px) translateX(1px) rotate(4deg);
+  }
+  50% {
+    transform: translateY(-8px) translateX(-1px) rotate(2deg);
+  }
+  75% {
+    transform: translateY(-3px) translateX(0.5px) rotate(3.5deg);
+  }
+}
+
+.animate-rocket {
+  animation: rocket-hover 5s ease-in-out infinite;
+}
+
+/* Shooting Star Animation with longer, more magical trails */
+@keyframes shooting-star {
+  0% {
+    transform: translateX(0) translateY(0) rotate(-35deg) scale(0);
+    opacity: 0;
+  }
+  1% {
+    opacity: 0.9;
+    transform: translateX(0) translateY(0) rotate(-35deg) scale(1);
+  }
+  12% {
+    transform: translateX(350px) translateY(245px) rotate(-35deg) scale(1);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(350px) translateY(245px) rotate(-35deg) scale(0);
+    opacity: 0;
+  }
+}
+
+.animate-shooting-star {
+  animation: shooting-star 6s cubic-bezier(0.15, 0.85, 0.35, 1) infinite;
+}
+
+/* Moon Glow subtle pulse but much larger glow */
+@keyframes moon-glow {
+  0%, 100% {
+    filter: drop-shadow(0 0 15px rgba(224, 169, 109, 0.5)) drop-shadow(0 0 25px rgba(135, 168, 120, 0.3));
+    transform: rotate(-10deg) scale(1.0);
+  }
+  50% {
+    filter: drop-shadow(0 0 30px rgba(224, 169, 109, 0.8)) drop-shadow(0 0 45px rgba(135, 168, 120, 0.5));
+    transform: rotate(-15deg) scale(1.08);
+  }
+}
+
+.animate-moon-glow {
+  animation: moon-glow 8s ease-in-out infinite;
+}
+
+/* Spinner for Spiral Galaxy in space */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 25s linear infinite;
+}
+
+
